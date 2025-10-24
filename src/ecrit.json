@@ -1,0 +1,808 @@
+[
+
+  {
+    "id": 51,
+    "page": 116,
+    "prompt": "  Quelle information donne ce panneau ? .",
+    "options": [
+      {
+        "key": "A",
+        "text": "Un nom."
+      },
+      {
+        "key": "B",
+        "text": "Un tarif."
+      },
+      {
+        "key": "C",
+        "text": "Une adresse."
+      },
+      {
+        "key": "D",
+        "text": "Une heure."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 52,
+    "page": 116,
+    "prompt": "Où est Alex ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "À l'école."
+      },
+      {
+        "key": "B",
+        "text": "À la maison."
+      },
+      {
+        "key": "C",
+        "text": "Au jardin."
+      },
+      {
+        "key": "D",
+        "text": "Avec sa mère"
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 53,
+    "page": 116,
+     
+  
+    "prompt": "Que demande Marie à Julien?",
+    "options": [
+      {
+        "key": "A",
+        "text": "D'écrire."
+      },
+      {
+        "key": "B",
+        "text": "De partir."
+      },
+      {
+        "key": "C",
+        "text": "De téléphoner."
+      },
+      {
+        "key": "D",
+        "text": "De venir."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 54,
+    "page": 117,
+    "prompt": "Pourquoi David écrit-il à Tessa.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pour annoncer son absence."
+      },
+      {
+        "key": "B",
+        "text": "Pour demander des conseils."
+      },
+      {
+        "key": "C",
+        "text": "Pour organiser une fête."
+      },
+      {
+        "key": "D",
+        "text": "Pour proposer une réunion."
+      }
+        ],
+        "answer": null
+      },
+
+
+  
+    {
+      "id": 55,
+      "page": 117,
+      "prompt": "Que propose ce site Internet ?",
+      "options": [
+      {
+        "key": "A",
+        "text": "De gagner beaucoup d'argent."
+      },
+      {
+        "key": "B",
+        "text": "De jouer à des jeux en ligne."
+      },
+      {
+        "key": "C",
+        "text": "De participer à un blog gratuit."
+      },
+      {
+        "key": "D",
+        "text": "De rencontrer des personnes."
+      }
+      ],
+      "answer": null
+    },
+
+  {
+    "id": 56,
+    "page": 118,
+    "prompt": "Que demande Madame Suard ?",
+    "options": [
+      {
+      "key": "A",
+      "text": "D'annuler le rendez- vous."
+      },
+      {
+      "key": "B",
+      "text": "De confirmer le rendez- vous."
+      },
+      {
+      "key": "C",
+      "text": "De prendre rendez-vous."
+      },
+      {
+      "key": "D",
+      "text": "De reporter le rendez-vous."
+      }
+    ],
+    "answer": null
+      },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  {
+    "id": 57,
+    "page": 118,
+    "prompt": "Quel est l'animal préféré des Français ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "L'oiseau."
+      },
+      {
+        "key": "B",
+        "text": "Le chat."
+      },
+      {
+        "key": "C",
+        "text": "Le chien."
+      },
+      {
+        "key": "D",
+        "text": "Le poisson."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 58,
+    "page": 118,
+    "prompt": "Où Carlos passe-t-il ses vacances ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "À la campagne."
+      },
+      {
+        "key": "B",
+        "text": "À lamer."
+      },
+      {
+        "key": "C",
+        "text": "À la montagne."
+      },
+      {
+        "key": "D",
+        "text": "En ville."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 59,
+    "page": 119,
+    "prompt": "Quelle est la caractéristique de la Foire de Paris ?",
+    "options": [
+        {
+        "key": "A",
+        "text": "Elle expose des objets fabriqués en France."
+      },
+      {
+        "key": "B",
+        "text": "Elle présente une grande variété de produits.."
+      },
+      {
+        "key": "C",
+        "text": "Elle rassemble un petit nombre de stands"
+      },
+      {
+        "key": "D",
+        "text": "Elle regroupe les arts du monde entier."
+      }
+
+
+ ],
+    "answer": null
+  },
+
+
+
+
+  {
+    "id": 60,
+    "page": 119,
+    "prompt": "Que fait M. Ribaud ?",
+    "options": [
+
+      {
+        "key": "A",
+        "text": "Il annonce une naissance."
+      },
+      {
+        "key": "B",
+        "text": "Il cherche du travail."
+      }, {
+        "key": "C",
+        "text": "Il demande un repos."
+      },
+      {
+        "key": "D",
+        "text": "Il rappelle un événement."
+      }
+    ],
+    "answer": null
+  },
+
+
+  {
+    "id": 61,
+    "page": 120,
+    "prompt": "Que feront les Français cet été ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La majorité d'entre eux partira en vacances."
+      },
+      {
+        "key": "B",
+        "text": "La majorité d'entre eux rest era à la maison."
+      },
+      {
+        "key": "C",
+        "text": "La moitié d'entre eux partira en vacances."
+      },
+      {
+        "key": "D",
+        "text": "La moitié d'entre eux restera à la maison."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 62,
+    "page": 120,
+    "prompt": "Que devra faire Élisa ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Des expériences écologiques."
+      },
+      {
+        "key": "B",
+        "text": "La promotion d'une région."
+      },
+      {
+        "key": "C",
+        "text": "Des recherches sur Internet."
+      },
+      {
+        "key": "D",
+        "text": "Du tourisme en Australie."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 63,
+    "page": 121,
+    "prompt": " Que demande Marion Fradel dans son courrier ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Un emploi permanent."
+      },
+      {
+        "key": "B",
+        "text": "Une formation pratique."
+      },
+      {
+        "key": "C",
+        "text": "Une inscription à l'école."
+      },
+      {
+        "key": "D",
+        "text": "Un travail de journaliste."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 64,
+    "page": 121,
+    "prompt": "D'après cet article, que conseille le gouvernement norvégien ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "D'éviter de consommer du saumon d'élevage."
+      },
+      {
+        "key": "B",
+        "text": "D'arrêter de consommer du saumon fumé."
+      },
+      {
+        "key": "C",
+        "text": "De nourrir les saumons de manière naturelle."
+      },
+      {
+        "key": "D",
+        "text": "De réduire la consommation de saumon fumé."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 65,
+    "page": 122,
+    "prompt": "Que réclament les manifestants ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La démission du gouvernement."
+      },
+      {
+        "key": "B",
+        "text": "Le droit au mariage pour tous."
+      },
+      {
+        "key": "C",
+        "text": "Les mêmes droits pour tous."
+      },
+      {
+        "key": "D",
+        "text": "L'organisation d'élections."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 66,
+    "page": 122,
+    "prompt": "Dans cet article, quel conseil est donné aux jeunes qui veulent faire des études à Paris ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bien respecter les délais d'inscription à l'université."
+      },
+      {
+        "key": "B",
+        "text": "Respecter rigoureusement les procédures d'inscription."
+      },
+      {
+        "key": "C",
+        "text": "S'inscrire dans une université dans une autre région."
+      },
+      {
+        "key": "D",
+        "text": "S'inscrire dans bien plus d'universités qu'il est demandé."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 67,
+    "page": 123,
+    "prompt": "Qu'apprend-t-on sur la tradition du muguet?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Elle a changé de signification avec le temps."
+      },
+      {
+        "key": "B",
+        "text": "Elle a été remplacée par une autre coutume."
+      },
+      {
+        "key": "C",
+        "text": "Elle est plus populaire de nos jours qu'avant."
+      },
+      {
+        "key": "D",
+        "text": "Elle trouve son origine dans l'Histoire de France."
+      }],
+    "answer": null
+  },
+
+
+
+
+
+  {
+    "id": 68,
+    "page": 123,
+    "prompt": "Que présente cet article ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Un hôpital d'un nouveau genre."
+      },
+      {
+        "key": "B",
+        "text": "Un outil de diagnostic très précis."
+      },{
+        "key": "C",
+        "text": "Un progrès médical important.."
+      },
+      {
+        "key": "D",
+        "text": "Un projet informatique ambitieux.."
+      }
+    ],
+    "answer": null
+  },
+
+
+
+  {
+    "id": 69,
+    "page": 124,
+    "prompt": "Que nous apprend cet article sur le MuCEM ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Il a été construit dans une zone géographique où la culture était peu représentée."
+      },
+      {
+        "key": "B",
+        "text": "Il peut exister grâce à l'action commune de plusieurs pays de l'Union européenne."
+      },
+      {
+        "key": "C",
+        "text": "Il répond à une volonté de mieux répartir l'accès à la culture sur le territoire français."
+      },
+      {
+        "key": "D",
+        "text": "Il réunit des oeuvres provenant de musées fermés ou peu visités par le grand public."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 70,
+    "page": 124,
+    "prompt": "Quel message fait passer le journaliste sur l'avenir de l'équipe de France ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Il est anéanti."
+      },
+      {
+        "key": "B",
+        "text": "Il est assuré."
+      },
+      {
+        "key": "C",
+        "text": "Il est inquiétant."
+      },
+      {
+        "key": "D",
+        "text": "Il est prometteur."
+      }
+    ],
+    "answer": null
+  },
+
+
+  {
+    "id": 71,
+    "page": 125,
+    "prompt": "Quel message principal fait passer le journaliste ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "L'industrie du luxe fait d'abord travailler des Français."
+      },
+      {
+        "key": "B",
+        "text": "Le luxe est l'industrie française la plus rentable de toutes."
+      },
+      {
+        "key": "C",
+        "text": "Le luxe est la meilleure des industries françaises."
+      },
+      {
+        "key": "D",
+        "text": "Le luxe représente le vrai savoir-faire à la française."
+      }
+    ],
+    "answer": null
+  },
+    {
+    "id": 72,
+    "page": 125,
+    "prompt": "Qu'affirme le conseiller linguistique de Radio-Canada ?",
+    "options": [
+      {
+      "key": "A",
+      "text": "Les journalistes devraient davantage improviser et rendre leur français moins familier."
+      },
+      {
+      "key": "B",
+      "text": "Les journalistes devraient rendre leur français moins convivial et surtout plus simple."
+      },
+      {
+      "key": "C",
+      "text": "Les journalistes parlent un français soutenu et beaucoup plus convenable qu'avant."
+      },
+      {
+      "key": "D",
+      "text": "Les journalistes peuvent, de manière raisonnable, se permettre certaines familiarités."
+      }
+    ],
+    "answer": null
+  },
+
+
+
+   {
+    "id": 73,
+    "page": 125,
+    "prompt": "Quelle est la particularité de cet artiste ?",
+    "options": [
+      {
+      "key": "A",
+      "text": "Il a élaboré une technique picturale innovante fondée sur l'utilisation d'outils."
+      },
+      {
+      "key": "B",
+      "text": "Il a réussi à se faire un nom dans le monde de l'art malgré son infirmité."
+      },
+      {
+      "key": "C",
+      "text": "Il crée des oeuvres qui peuvent être appréciées des personnes handicapées."
+      },
+      {
+      "key": "D",
+      "text": "Il est reconnu pour son oeuvre qui mélange les styles religieux et contemporain."
+      }
+    
+    ],
+    "answer": null
+  },
+
+
+
+
+
+ {
+    "id": 74,
+    "page": 126,
+    "prompt": "Selon l'Association April, quel serait le principal atout des logiciels libres ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ls correspondraient davantage au cadre légal établi par le gouvernement."
+      },
+      {
+        "key": "B",
+        "text": "Ils faciliteraient l'entrée du numérique dans les établissements scolaires."
+      },
+      {
+        "key": "C",
+        "text": "Ils favoriseraient l'apprentissage à grande échelle des écoliers français."
+      },
+      {
+        "key": "D",
+        "text": "Ils permettraient de contrôler la diffusion des informations personnelles."
+      }
+    ],
+    "answer": null
+  },
+
+  
+
+
+  
+
+
+
+
+
+
+  {
+    "id": 75,
+    "page": 127,
+    "prompt": "Pour quelle raison le gaz de schiste fait-il débat au Québec ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Il menace de destruction les terres cultivables de la province."
+      },
+      {
+        "key": "B",
+        "text": "L'impact écologique de son exploitation est encore méconnu."
+      },
+      {
+        "key": "C",
+        "text": "Les bénéfices liés à cette source d'énergie sont insuffisants."
+      },
+      {
+        "key": "D",
+        "text": "Son utilisation a été autorisée sans consultation préalable."
+      }
+    ],
+    "answer": null
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  {
+    "id": 76,
+    "page": 127,
+    "prompt": "Que dénonce principalement l'auteur de cet article ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La décision arbitraire des banques de donner accès ou non à leurs services à certaines personnes."
+      },
+      {
+        "key": "B",
+        "text": "La décision des banques d'exclure systématiquement les plus démunis des moyens de paiement courants."
+      },
+      {
+        "key": "C",
+        "text": "La durée arbitraire de l'exclusion bancaire décidée par les banques à l'encontre de leurs clients."
+      },
+      {
+        "key": "D",
+        "text": "La dépendance des banques à la conjoncture économique générale qui les empêche d'agir librement."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 77,
+    "page": 129,
+    "prompt": "D'après l'auteur de cet article, qu'est-il urgent de faire? ",
+    "options": [
+      {
+      "key": "A",
+      "text": "Combattre à tout prix la prédominance de l'anglais."
+      },
+      {
+      "key": "B",
+      "text": "Conserver à la langue française son caractère international."
+      },
+      {
+      "key": "C",
+      "text": "Faire du français la seule langue officielle des institutions."
+      },
+      {
+      "key": "D",
+      "text": "Redonner à la langue française son prestige perdu."
+      }
+    ],
+   
+    "answer": null
+  },
+  {
+    "id": 78,
+    "page": null,
+    "prompt": "Pourquoi la nocivité des téléphones portables est-elle difficile à établir de manière précise ?",
+    "options": [
+      {
+      "key": "A",
+      "text": "L'évolution constante des appareils complique la tâche."
+      },
+      {
+      "key": "B",
+      "text": "La recherche dans ce domaine est encore peu développée."
+      },
+      {
+      "key": "C",
+      "text": "Les expériences à conduire sont elles-mêmes néfastes."
+      },
+      {
+      "key": "D",
+      "text": "Les nombreux rapports scientifiques sont contradictoires."
+      }
+      
+    ],
+    "answer": null
+  },
+
+
+  {
+    "id": 79,
+    "page": null,
+    "prompt": "Que nous apprend le journaliste sur ce projet de loi ?",
+    "options": [
+      {
+      "key": "A",
+      "text": "Il sera voté à condition que le rapport des spécialistes le valide."
+      },
+      {
+      "key": "B",
+      "text": "Il a peu de chance d'être accepté par les dirigeants en place."
+      },
+      {
+      "key": "C",
+      "text": "Il a déjà reçu l'aval des instances politiques qui doivent le voter."
+      },
+      {
+      "key": "D",
+      "text": "Il sera étudié quand l'agenda du gouvernement le permettra."
+      }
+      
+    ],
+    "answer": null
+  },
+  {
+    "id": 80,
+    "page": null,
+    "prompt": "D'après les informations contenues dans cet extrait littéraire que peut-on affirmer sur la famille d'Hussein ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Il s'agit d'une famille de condition modeste."
+      },
+      {
+        "key": "B",
+        "text": "La situation financière de sa famille est correcte."
+      },
+      {
+        "key": "C",
+        "text": "Sa famille a de grosses rentrées d'argent."
+      },
+      {
+        "key": "D",
+        "text": "Sa famille ne connaît plus de problèmes financiers."
+      }
+    ],
+    "answer": null
+  }
+]

@@ -1,0 +1,10 @@
+# Node
+node_modules/
+dist/
+build/
+.env
+.vscode/
+*.log
+# mac/windows
+.DS_Store
+Thumbs.db

@@ -1,0 +1,727 @@
+[
+  {
+    "id": 1,
+    "page": 103,
+    "prompt": " Écoutez les 4 propositions. Choisissez celle gui correspond à l'image. ",
+    "options": [
+      {
+        "key": "A",
+        "text": ""
+      },    {
+        "key": "B",
+        "text": ""
+      },
+    {
+        "key": "C",
+        "text": ""
+      },
+          {
+        "key": "D",
+        "text": ""
+      }
+
+    ],
+    "answer": null
+  },
+  {
+    "id": 2,
+    "page": 104,
+    "prompt": " Écoutez le document sonore et la question. Choisissez la bonne réponse. ",
+    "options": [
+      {
+        "key": "A",
+        "text": "j'ai 25 ans."
+      },
+      {
+        "key": "B",
+        "text": "j'étudie l'économie."
+      },
+      {
+        "key": "C",
+        "text": "j'habite à Bordeaux."
+      },
+      {
+        "key": "D",
+        "text": "Je m'appelle Thomas."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 3,
+    "page": 104,
+     "prompt": " Écoutez le document sonore et la question. Choisissez la bonne réponse. ",
+    "options": [
+      {
+        "key": "A",
+        "text": "Il est à la plage."
+      },
+      {
+        "key": "B",
+        "text": "Il est grand."
+      },
+      {
+        "key": "C",
+        "text": "Il mange beaucoup."
+      },
+      {
+        "key": "D",
+        "text": "Il va bien."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 4,
+    "page": 104,
+    "prompt": " Écoutez le document sonore et la question. Choisissez la bonne réponse. ",
+    "options": [
+    {
+        "key": "A",
+        "text": ""
+      },    {
+        "key": "B",
+        "text": ""
+      },
+    {
+        "key": "C",
+        "text": ""
+      },
+          {
+        "key": "D",
+        "text": ""
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 5,
+    "page": 104,
+    "prompt": " Écoutez le document sonore et la question. Choisissez la bonne réponse. ",
+    "options": [
+      {
+        "key": "A",
+        "text": ""
+      },    {
+        "key": "B",
+        "text": ""
+      },
+    {
+        "key": "C",
+        "text": ""
+      },
+          {
+        "key": "D",
+        "text": ""
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 6,
+    "page": 104,
+    "prompt": " Écoutez le document sonore et la question. Choisissez la bonne réponse. ",
+    "options": [
+      {
+        "key": "A",
+        "text": "Parce qu'il a un autre rendez-vous."
+      },
+      {
+        "key": "B",
+        "text": "Parce qu'il fait beaucoup trop chaud."
+      },
+      {
+        "key": "C",
+        "text": "Parce que John ne l'accompagne pas."
+      },
+      {
+        "key": "D",
+        "text": "Parce que le temps n'est pas beau."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 7,
+    "page": 105,
+    "prompt": " Écoutez le document sonore et la question. Choisissez la bonne réponse. ",
+    "options": [
+      {
+        "key": "A",
+        "text": "Il aime assez bien."
+      },
+      {
+        "key": "B",
+        "text": "Il aime beaucoup."
+      },
+      {
+        "key": "C",
+        "text": "Il n'aime pas beaucoup."
+      },
+      {
+        "key": "D",
+        "text": "Il n'aime pas du tout."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 8,
+    "page": 105,
+    "prompt": " Écoutez le document sonore et la question. Choisissez la bonne réponse. ",
+    "options": [
+      {
+        "key": "A",
+        "text": "d'autobus."
+      },
+      {
+        "key": "B",
+        "text": "d'avion."
+      },
+      {
+        "key": "C",
+        "text": "de bateau."
+      },
+      {
+        "key": "D",
+        "text": "de train."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 9,
+    "page": 105,
+    "prompt": " Écoutez le document sonore et la question. Choisissez la bonne réponse. ",
+    "options": [
+      {
+        "key": "A",
+        "text": "De la tête."
+      },
+      {
+        "key": "B",
+        "text": "Des jambes."
+      },
+      {
+        "key": "C",
+        "text": "Des pieds."
+      },
+      {
+        "key": "D",
+        "text": "Du dos."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 10,
+    "page": 105,
+    "prompt": " Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+    "options": [
+      {
+        "key": "A",
+        "text": " Un appartement à Marseille."
+      },
+      {
+        "key": "B",
+        "text": " Un appartement à Paris."
+      },
+      {
+        "key": "C",
+        "text": "Un nouveau travail à Marseille."
+      },
+      {
+        "key": "D",
+        "text": " Un nouveau travail à Paris."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 11,
+    "page": 106,
+    "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse. ",
+    "options": [
+      {
+        "key": "A",
+        "text": "Aux adolescents."
+      },
+      {
+        "key": "B",
+        "text": "Aux adultes."
+      },
+      {
+        "key": "C",
+        "text": "Aux enfants."
+      },
+      {
+        "key": "D",
+        "text": "Aux familles."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 12,
+    "page": 106,
+    "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Une émission de jeux-concours."
+      },
+      {
+        "key": "B",
+        "text": "Une émission musicale."
+      },
+      {
+        "key": "C",
+        "text": "Une émission sur la danse."
+      },
+      {
+        "key": "D",
+        "text": " Une émission sur les voyages."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 13,
+    "page": 106,
+    "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Les étudiants."
+      },
+      {
+        "key": "B",
+        "text": "Les élèves."
+      },
+      {
+        "key": "C",
+        "text": "Les touristes."
+      },
+      {
+        "key": "D",
+        "text": "Les travailleurs."
+      }
+          ],
+      "answer": null},
+
+     { 
+      "id": 14,
+    "page": 106,
+    "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+    "options": [
+      {
+
+      
+        "key": "A",
+        "text": "Il faut essentiellement utiliser les nouvelles méthodes."
+      },
+      {
+        "key": "B",
+        "text": " Il faut seulement utiliser les nouvelles technologies."
+      },
+        {
+        "key": "C",
+        "text": " Il faut uniquement utiliser les moyens traditionnels."
+      },  {
+        "key": "D",
+        "text": " Il faut utiliser de la même manière toutes les mé:hodes."
+      }
+    ],
+    "answer": null
+  },
+  
+  {
+    "id": 15,
+    "page": 106,
+    "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ceux qui ont réservé."
+      },
+      {
+        "key": "B",
+        "text": "Les amoureux du confort."
+      },
+      {
+        "key": "C",
+        "text": "Les spectateurs riches."
+      },
+      {
+        "key": "D",
+        "text": "Tous les spectateurs."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 16,
+    "page": 107,
+    "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse",
+    "options": [
+      {
+        "key": "A",
+        "text": "La lune cachera complètement le soleil."
+      },
+      {
+        "key": "B",
+        "text": "La lune et la terre seront peu éloignées."
+      },
+       {
+        "key": "C",
+        "text": "On verra la lune très proche du soleil."
+      },
+       {
+        "key": "D",
+        "text": " Un satellite s'approchera de la lune.."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 17,
+    "page": 107,
+    "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+    "options": [
+      {
+        "key": "A",
+        "text": "C'est un produit essentiel pour la santé."
+      },
+      {
+        "key": "B",
+        "text": "Ces qualités nutritionnelles ont diminué."
+      },
+      {
+        "key": "C",
+        "text": "n faut le consommer avec modération."
+      },
+      {
+        "key": "D",
+        "text": "Sa saveur a tendance à se standardiser."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 18,
+    "page": 107,
+    "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+    "options": [
+      {
+        "key": "A",
+        "text": "L'empreinte écologique des bouquets de fleurs."
+      },
+      {
+        "key": "B",
+        "text": "L'origine géographique des espèces de fleurs."
+      },
+      {
+        "key": "C",
+        "text": "La disparition de nombreuses variétés de fleurs."
+      },
+      {
+        "key": "D",
+        "text": "Les nouvelles méthodes de culture des fleurs."
+      }],
+    "answer": null
+  },
+
+
+  {
+    "id": 19,
+    "page": 107,
+    "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+    "options": [
+      
+      {
+        "key": "A",
+        "text": "Non, c'est prouvé qu'elle ne l'est d'aucune façon."
+      },
+      {
+        "key": "B",
+        "text": "Non, c'est un instrument inutile et dangereux.."
+      },
+      {     "key": "C",
+        "text": "Oui, elle est très efficace car elle est dissuasive."
+      }
+      ,
+      {
+        "key": "D",
+        "text": "Oui, mais son usage est limité et peu convaincant."
+      }
+    ],
+    "answer": null
+  },
+
+  
+  {
+    "id": 20,
+    "page": 107,
+    "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Il attire des milliers de touristes chaque année."
+      },
+      {
+        "key": "B",
+        "text": "Il est un des sommets les plus hauts du monde."
+      },
+      {
+        "key": "C",
+        "text": "n est une source d'inspiration pour les artistes."
+      },
+      {
+        "key": "D",
+        "text": "Son sommet est entouré de merveilles naturelles."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 21,
+    "page": 108,
+    "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse",
+    "options": [
+      {
+        "key": "A",
+        "text": "Une panne technique a empêché un grand nombre de personnes de s'inscrire sur ce réseau."
+      },
+      {
+        "key": "B",
+        "text": "Une panne informatique a supprimé les données personnelles d'un grand nombre d'utilisateurs."
+      },
+      {
+        "key": "C",
+        "text": "Un problème informatique a provoqué la publication de données personnelles d'utilisateurs."
+      },
+      {
+        "key": "D",
+        "text": "Un problème technique a regroupé et mélangé les données personnelles de millions d'utilisateurs."
+      }  ],
+    "answer": null
+  },
+
+
+  {
+    "id": 22,
+    "page": 107,
+    "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Une conférence pour mieux connaître la loi."
+      },
+      {
+        "key": "B",
+        "text": "Une leçon de droit en ligne pour les étudiants."
+      },
+       {
+        "key": "C",
+        "text": "Une méthode pour se préparer à un examen."
+      },
+      {
+        "key": "D",
+        "text": "Une réflexion sur le devoir moral des citoyens."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 23,
+    "page": 108,
+    "prompt": " Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+    "options": [
+      {
+        "key": "A",
+        "text": " De la conjoncture économique générale."
+      },
+      {
+        "key": "B",
+        "text": "De rien en particulier, selon toute apparence."
+      },
+      {
+        "key": "C",
+        "text": "Des loyers appliqués dans certaines capitales."
+      },
+      {
+        "key": "D",
+        "text": " Tout particulièrement de la crise de 1991."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 24,
+    "page": 108,
+    "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse. ",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ils constituent un apport innovant pour la cuisine traditionnelle française."
+      },
+      {
+        "key": "B",
+        "text": "Ils font partie du folklore gastronomique de certaines régions du monde."
+      },
+      {
+        "key": "C",
+        "text": "Ils ont des qualités nutritionnelles supérieures aux aliments industriels."
+      },
+      {
+        "key": "D",
+        "text": "Ils représentent une véritable alternative alimentaire pour les hommes."
+      }
+    ],
+    "answer": null
+  },
+
+  {
+    "id": 25,
+    "page": 109,
+    "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+    "options": [
+      {
+        "key": "A",
+        "text": "L'engouement des Français pour ce produit est unique en Europe."
+      },
+      {
+        "key": "B",
+        "text": "Les enjeux sanitaires et commerciaux sont très importants."
+      },
+      {
+        "key": "C",
+        "text": "Les laboratoires pharmaceutiques souhaitent en interdire la vente."
+      },
+      {
+        "key": "D",
+        "text": "Son utilisation est déjà encadrée par la loi dans certains pays européens."
+      }
+     ],
+    "answer": null
+  },
+
+      {
+        "id": 26,
+        "page": 109,
+        "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+        "options": [
+          {
+            "key": "A",
+            "text": "Les autorités aéroportuaires canadiennes ne sont pas responsables de cet accident."
+          },
+      {
+        "key": "B",
+        "text": "Les autorités canadiennes et Air France se partagent la responsabilité de cet accident."
+      },
+       {
+        "key": "C",
+        "text": "La compagnie Air France n'est absolument pas responsable de cet incident."
+      }, {
+        "key": "D",
+        "text": "Les conditions météorologiques sont la principale cause de cet accident."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 27,
+    "page": 109,
+    "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Le comportement discutable des climatologues."
+      },
+      {
+        "key": "B",
+        "text": "Le désintérêt des autorités pour les changements climatiques."
+      },
+      {
+        "key": "C",
+        "text": "Le manque de moyens dont disposent les chercheurs."
+      },
+      {
+        "key": "D",
+        "text": "Les piètres critères de recrutement des météorologues."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 28,
+    "page": 109,
+    "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+    "options": [
+      {
+        "key": "A",
+        "text": "L'accès trop facile au tourisme culturel."
+      },
+      {
+        "key": "B",
+        "text": "La marchandisation du tourisme culturel."
+      },
+      {
+        "key": "C",
+        "text": "Le mauvais goût culturel des touristes."
+      },
+      {
+        "key": "D",
+        "text": "La valorisation du patrimoine culturel."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 29,
+    "page": 110,
+    "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Les dépressifs ont tous une activité cérébrale plus active."
+      },
+      {
+        "key": "B",
+        "text": "La dépression serait liée à une forte activité cérébrale."
+      },
+      {
+        "key": "C",
+        "text": "L'inactivité cérébrale accélère le processus de la dépression."
+      },
+      {
+        "key": "D",
+        "text": "Les personnes inactives sont plus enclines à la dépression nerveuse."
+      } ],
+    "answer": null
+  },
+
+
+
+
+ {
+    "id": 30,
+    "page": 110,
+    "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+    "options": [     {
+        "key": "A",
+        "text": "C'est un gage que l'homme est capable de discernement."
+      }, {
+        "key": "B",
+        "text": "C'est un sentiment pernicieux qui altère l'esprit critique."
+      }, {
+        "key": "C",
+        "text": "C'est une colère saine provoquée par une action injuste."
+      }, {
+        "key": "D",
+        "text": "C'est une révolte intérieure qui fait avancer les hommes."
+      }
+    ],
+    "answer": null
+  }
+]

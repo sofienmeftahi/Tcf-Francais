@@ -1,0 +1,535 @@
+[{
+    "id": 31,
+    "page": 111,
+    "prompt": "Et toi ? Tu...",
+    "options": [
+      {
+        "key": "A",
+        "text": "apprends "
+      },
+      {
+        "key": "B",
+        "text": "fais"
+      },
+      {
+        "key": "C",
+        "text": "jouer"
+      },
+      {
+        "key": "D",
+        "text": "regardes"
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 32,
+    "page": 111,
+    "prompt": "Tu as vu Paul ! Il est arrivé... !",
+    "options": [
+      {
+        "key": "A",
+        "text": "à"
+      },{
+        "key": "B",
+        "text": "en"
+      },{
+        "key": "C",
+        "text": "où"
+      },{
+        "key": "D",
+        "text": "quand"
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 33,
+    "page": 111,
+    "prompt": "Au revoir Karim, on se voit le mois...",
+    "options": [
+      {
+        "key": "A",
+        "text": "dernier ?"
+      },
+      {
+        "key": "B",
+        "text": "passé? "
+      },
+      {
+        "key": "C",
+        "text": " prochain "
+      },
+      {
+        "key": "D",
+        "text": "suivant. "
+      }
+ ],
+    "answer": null
+  },
+
+
+   {"id": 34,
+    "page": 113,
+    "prompt": "Elle est en...................n y a un problème de transports",
+    "options": [
+
+      {
+        "key": "A",
+        "text": "maladie"
+      },
+      {
+        "key": "B",
+        "text": "retard"
+      },
+       {
+        "key": "C",
+        "text": "réunion"
+      },
+       {
+        "key": "D",
+        "text": "vacances."
+      }
+    ],
+    "answer": null
+  },
+
+
+  {"id": 35,
+    "page": 113,
+    "prompt": "Nous avons organisé une réunion mais..............collègue n'est venu",
+    "options": [
+
+      {
+        "key": "A",
+        "text": "aucun"
+      },
+      {
+        "key": "B",
+        "text": "chacun"
+      },
+       {
+        "key": "C",
+        "text": "personne"
+      },
+       {
+        "key": "D",
+        "text": "plusieurs."
+      }
+    ],
+    "answer": null
+  },
+
+
+  {"id": 36,
+    "page": 113,
+    "prompt": "Je dois faire vite car Marius m' ...........................pour partir et je suis déjà très en retard.",
+    "options": [
+
+      {
+        "key": "A",
+        "text": "attendaient"
+      },
+      {
+        "key": "B",
+        "text": "attend"
+      },
+       {
+        "key": "C",
+        "text": "a attendu"
+      },
+       {
+        "key": "D",
+        "text": "allait t'attendre."
+      }
+    ],
+    "answer": null
+  },
+
+
+
+
+{
+    "id": 37,
+    "page": 112,
+    "prompt": "Ma dent me fait mal............................un cachet, ça ira mieux.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Avoir pris"
+      },
+      {
+        "key": "B",
+        "text": "En prenant"
+      },
+      {
+        "key": "C",
+        "text": "Prendre"
+      },
+      {
+        "key": "D",
+        "text": "Pris"
+      }
+    ],
+    "answer": null
+  },
+
+
+
+
+  {
+    "id": 38,
+    "page": 112,
+    "prompt": "L'homme...........................il est question dans ce film n'est pas si mauvais.",
+    "options": [
+      {
+        "key": "A",
+        "text": "dont"
+      },
+      {
+        "key": "B",
+        "text": "où"
+      },
+      {
+        "key": "C",
+        "text": "qu'"
+      },
+      {
+       
+        "key": "D",
+        "text": "qui"
+      }
+    ],
+    "answer": null
+  },
+
+
+
+
+
+
+  {
+    "id": 39,
+    "page": 112,
+    "prompt": "Si.........................l'argent nécessaire, je ferais ce voyage avec toi.",
+    "options": [
+      {
+        "key": "A",
+        "text": "j'ai"
+      },
+      {
+        "key": "B",
+        "text": "j'aurai"
+      },
+      {
+        "key": "C",
+        "text": "j'aurais'"
+      },
+      {
+       
+        "key": "D",
+        "text": "j'avais"
+      }
+    ],
+    "answer": null
+  },
+  
+  {
+    "id": 40,
+    "page": 113,
+    "prompt": "Je n'ai pas vu Samuel depuis deux ans!......................qu'il viendra à la fête ce soir.",
+    "options": [
+      {
+        "key": "A",
+        "text": "J'attends."
+      },
+      {
+        "key": "B",
+        "text": "J'espère."
+      },
+      {
+        "key": "C",
+        "text": "Je désire"
+      },
+      {
+        "key": "D",
+        "text": "Je souhaite."
+      }
+    ],
+    "answer": null
+  },
+
+  
+  {
+    "id": 41,
+    "page": 113,
+    "prompt": "Issu des exploitations de nos régions, ce lait est collecté et conditionné en France./////////////Que signifie le mot « conditionné » ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "chauffé."
+      },
+      {
+        "key": "B",
+        "text": "contrôlé."
+      },
+      {
+        "key": "C",
+        "text": "distribué."
+      },
+      {
+        "key": "D",
+        "text": "emballé."
+      }
+    ],
+    "answer": null
+  },
+
+  {
+    "id": 42,
+    "page": 114,
+    "prompt": "................................nous ne soyons pas toujours d'accord, nous sommes bons amis.",
+    "options": [
+       {
+        "key": "A",
+        "text": "À condition que."
+      },
+      {
+        "key": "B",
+        "text": "À moins que"
+      },
+      {
+        "key": "C",
+        "text": "Bien que"
+      },
+      {
+        "key": "D",
+        "text": "Même si."
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 43,
+    "page": 115,
+    "prompt": "ls se sont...........................les mains avant le déjeuner",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lavé"
+      },
+      {
+        "key": "B",
+        "text": "lavée"
+      },   {
+        "key": "C",
+        "text": "lavées"
+      },
+      {
+        "key": "D",
+        "text": "lavés"
+      }
+    ],
+    "answer": null
+  },
+ 
+  {
+    "id": 44,
+    "page": 113,
+    "options": [
+      {
+        "key": "A",
+        "text": "au cas où"
+      },
+      {
+        "key": "B",
+        "text": "dès que"
+      },
+      {
+        "key": "C",
+        "text": "quand"
+      },
+      {
+        "key": "D",
+        "text": "si"
+      }
+    ],
+    "answer": null
+  },
+  {
+    "id": 45,
+    "page": 113,
+    "prompt": "Cette nouvelle situation politique n'est jamais arrivée. Elle est très intéressante. ........Analyser",
+    "options": [
+      {
+        "key": "A",
+        "text": "à"
+      },
+      {
+        "key": "B",
+        "text": "d'"
+      },
+      {
+        "key": "C",
+        "text": "par"
+      },
+      {
+        "key": "D",
+        "text": "pour"
+      }
+    ],
+    "answer": null
+  },
+
+
+
+
+{
+    "id": 46,
+    "page": 113,
+    "prompt": "Je serais venue t'aider à déménager, mais pour ça il.......que tu me préviennes.",
+    "options": [
+      {
+        "key": "A",
+        "text": "aura fallu"
+      },
+      {
+        "key": "B",
+        "text": "aurait fallu'"
+      },
+      {
+        "key": "C",
+        "text": "avait fallu"
+      },
+      {
+        "key": "D",
+        "text": "eut fallu"
+      }
+    ],
+    "answer": null
+  },
+
+
+
+
+
+
+
+
+
+{
+    "id": 47,
+    "page": 113,
+    "prompt": "Nous partîmes cinq cents  mais par un prompt renfort Nous nous vîmes trois mille en arrivant au port ./////////Que signifie le mot« prompt» ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Conséquent."
+      },
+      {
+        "key": "B",
+        "text": "Empressé.'"
+      },
+      {
+        "key": "C",
+        "text": "Important."
+      },
+      {
+        "key": "D",
+        "text": "Opportun."
+      }
+    ],
+    "answer": null
+  },
+
+
+
+
+
+
+
+
+
+
+
+{
+    "id": 48,
+    "page": 113,
+    "prompt": "Alors que l'entreprise était dans une relative bonne santé financière ces deux dernières années,elle se retrouve aujourd'hui dans la tourmente et dépose le bilan//////Que signifie l'expression « dépose le bilan» ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Délocaliser."
+      },
+      {
+        "key": "B",
+        "text": " Entreprendre.'"
+      },
+      {
+        "key": "C",
+        "text": "Faire faillite."
+      },
+      {
+        "key": "D",
+        "text": "Se développer."
+      }
+    ],
+    "answer": null
+  },
+
+
+
+{
+    "id": 49,
+    "page": 113,
+    "prompt": "Suite à une série de retards, cet employé a été mis...................pour une durée indéterminée.",
+    "options": [
+      {
+        "key": "A",
+        "text": "à pied"
+      },
+      {
+        "key": "B",
+        "text": "aupied'"
+      },
+      {
+        "key": "C",
+        "text": "en pied"
+      },
+      {
+        "key": "D",
+        "text": "sur pied"
+      }
+    ],
+    "answer": null
+  },
+
+{
+    "id": 50,
+    "page": 113,
+    "prompt": "Cette série documentaire en trois volets retrace un siècle d'histoire de la Chine en détaillant ................son. m le statut de supeqmissance.",
+    "options": [
+      {
+        "key": "A",
+        "text": "accession"
+      },
+      {
+        "key": "B",
+        "text": "adhésion'"
+      },
+      {
+        "key": "C",
+        "text": "ascension"
+      },
+      {
+        "key": "D",
+        "text": "aversion"
+      }
+    ],
+    "answer": null
+  }
+
+
+
+
+]
